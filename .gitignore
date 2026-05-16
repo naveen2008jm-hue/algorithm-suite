@@ -1,0 +1,18 @@
+# Build directories and artifacts
+build/
+build_cmake/
+*.exe
+*.o
+*.obj
+*.out
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary screenshots
+*.webp
+
+# OS generated files
+.DS_Store
+Thumbs.db

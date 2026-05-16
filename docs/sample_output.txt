@@ -1,0 +1,146 @@
+﻿
+============================================================
+  ALGORITHM SUITE: Sorting | Searching | DP | Greedy
+============================================================
+
+------------------------------------------------------------
+  SORTING TESTS
+------------------------------------------------------------
+
+------------------------------------------------------------
+  BINARY SEARCH TESTS
+------------------------------------------------------------
+
+------------------------------------------------------------
+  KNAPSACK DP TESTS
+------------------------------------------------------------
+
+------------------------------------------------------------
+  INTERVAL SCHEDULING TESTS
+------------------------------------------------------------
+
+============================================================
+  TEST RESULTS
+============================================================
+  [PASS] MergeSort: basic 9-element array
+  [PASS] MergeSort: empty array
+  [PASS] MergeSort: single element
+  [PASS] MergeSort: all duplicates
+  [PASS] MergeSort: reverse-sorted 1000 elements
+  [PASS] MergeSort: random 10000 elements
+  [PASS] MergeSort: sorted result matches std::sort
+  [PASS] QuickSort: basic 9-element array
+  [PASS] QuickSort: empty array
+  [PASS] QuickSort: single element
+  [PASS] QuickSort: already-sorted 1000 elements (median-of-3)
+  [PASS] QuickSort: reverse-sorted 1000 elements
+  [PASS] QuickSort: random 10000 elements
+  [PASS] QuickSort: all-same 5000 elements
+  [PASS] BinarySearch: find first element
+  [PASS] BinarySearch: find last element
+  [PASS] BinarySearch: find middle element
+  [PASS] BinarySearch: target not present
+  [PASS] BinarySearch: target < all
+  [PASS] BinarySearch: target > all
+  [PASS] BinarySearch: empty array
+  [PASS] BinarySearch: single element found
+  [PASS] BinarySearch: single element not found
+  [PASS] LowerBound: first 4 at index 2
+  [PASS] UpperBound: past-end of 4 at index 5
+  [PASS] CountOccurrences: three 4s
+  [PASS] CountOccurrences: value absent
+  [PASS] BinarySearch: found in 100K array
+  [PASS] BinarySearch: not in 100K array
+  [PASS] Knapsack: classic textbook max value
+  [PASS] Knapsack: classic textbook weight
+  [PASS] Knapsack: single item fits
+  [PASS] Knapsack: single item count
+  [PASS] Knapsack: nothing fits -- value 0
+  [PASS] Knapsack: nothing fits -- no items
+  [PASS] Knapsack: zero capacity
+  [PASS] Knapsack: all items fit
+  [PASS] Knapsack: all items selected
+  [PASS] Knapsack: space-optimized == full DP
+  [PASS] Knapsack: large instance full==opt
+  [PASS] Knapsack: large instance positive value
+  [PASS] IntervalScheduling: classic -- count >= 4
+  [PASS] IntervalScheduling: all non-overlapping selected
+  [PASS] IntervalScheduling: all overlapping -- pick 1
+  [PASS] IntervalScheduling: empty input
+  [PASS] IntervalScheduling: single activity
+  [PASS] WeightedInterval: optimal value
+------------------------------------------------------------
+  Total: 47  |  Passed: 47  |  Failed: 0
+============================================================
+
+
+============================================================
+  RUNTIME BENCHMARKS (avg over 5 runs)
+============================================================
+
+  [Sorting -- Random Input]
+------------------------------------------------------------
+MergeSort                            n=1000      0.00       us
+QuickSort                            n=1000      0.00       us
+std::sort (baseline)                 n=1000      107.40     us
+
+MergeSort                            n=10000     2588.60    us
+QuickSort                            n=10000     906.60     us
+std::sort (baseline)                 n=10000     600.00     us
+
+MergeSort                            n=100000    26212.00   us
+QuickSort                            n=100000    9979.20    us
+std::sort (baseline)                 n=100000    8366.80    us
+
+MergeSort                            n=500000    143355.80  us
+QuickSort                            n=500000    53521.60   us
+std::sort (baseline)                 n=500000    49442.20   us
+
+
+  [Sorting -- Already Sorted (stress test)]
+------------------------------------------------------------
+MergeSort (sorted input)             n=1000      0.00       us
+QuickSort median-of-3 (sorted)       n=1000      0.00       us
+
+MergeSort (sorted input)             n=10000     1766.00    us
+QuickSort median-of-3 (sorted)       n=10000     200.00     us
+
+MergeSort (sorted input)             n=100000    16421.60   us
+QuickSort median-of-3 (sorted)       n=100000    1648.80    us
+
+
+  [Binary Search]
+------------------------------------------------------------
+BinarySearch (found)                 n=1000      0.00       us
+BinarySearch (not found)             n=1000      0.00       us
+
+BinarySearch (found)                 n=10000     0.00       us
+BinarySearch (not found)             n=10000     0.00       us
+
+BinarySearch (found)                 n=100000    0.00       us
+BinarySearch (not found)             n=100000    0.00       us
+
+BinarySearch (found)                 n=500000    0.00       us
+BinarySearch (not found)             n=500000    0.00       us
+
+
+  [0/1 Knapsack DP]
+------------------------------------------------------------
+Knapsack full DP                     n=50        0.00       us
+Knapsack space-optimized             n=50        0.00       us
+
+Knapsack full DP                     n=100       0.00       us
+Knapsack space-optimized             n=100       0.00       us
+
+Knapsack full DP                     n=500       3996.20    us
+Knapsack space-optimized             n=500       1006.20    us
+
+
+  [Interval Scheduling (Greedy)]
+------------------------------------------------------------
+IntervalScheduling                   n=1000      221.00     us
+
+IntervalScheduling                   n=10000     1145.80    us
+
+IntervalScheduling                   n=100000    14057.00   us
+
